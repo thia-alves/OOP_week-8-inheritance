@@ -1,28 +1,27 @@
 package ie.atu.oop.week2;
-
-public class person {
-    private String Name;
+public class Person {
+    private String name;
     private String address;
     private String phoneNumber;
 
-    public person(String name, String address, String phoneNumber){
-        this.Name = name;
+    public Person(String name, String address, String phoneNumber){
+        this.name = name;
         this.address = address;
         this.phoneNumber = phoneNumber;
     }
 
-    public person(){
-        this.Name = "";
+    public Person(){
+        this.name = "";
         this.address = "";
         this.phoneNumber = "";
     }
 
     public String getName() {
-        return Name;
+        return name;
     }
 
     public void setName(String name) {
-        Name = name;
+        this.name = name;
     }
 
     public String getAddress() {
@@ -43,8 +42,8 @@ public class person {
 
     @Override
     public String toString() {
-        return "person{" +
-                "Name='" + Name + '\'' +
+        return "Person{" +
+                "name='" + name + '\'' +
                 ", address='" + address + '\'' +
                 ", phoneNumber='" + phoneNumber + '\'' +
                 '}';
