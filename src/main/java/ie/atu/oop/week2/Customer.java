@@ -1,6 +1,5 @@
 package ie.atu.oop.week2;
-
-public class Customer extends person  {
+public class Customer extends Person {
     private int customerNumber;
     private boolean mailingList;
 
@@ -14,7 +13,7 @@ public class Customer extends person  {
     public Customer()
     {
         super();
-        this.customerNumber =0;
+        this.customerNumber = 0;
         this.mailingList = false;
     }
 
@@ -37,9 +36,8 @@ public class Customer extends person  {
     @Override
     public String toString() {
         return "Customer{" + super.toString() +
-                "customerNumber=" + customerNumber +
+                ", customerNumber=" + customerNumber +
                 ", mailingList=" + mailingList +
                 '}';
     }
 }
-

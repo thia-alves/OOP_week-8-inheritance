@@ -1,22 +1,14 @@
 package ie.atu.oop.week2;
 
-public class Tickets {
+public class Ticket {
     private String eventName;
     private String holderName;
     private double basePrice;
 
-
-    public Tickets(String eventName, String holderName, double basePrice) {
+    public Ticket(String eventName, String holderName, double basePrice) {
         this.eventName = eventName;
         this.holderName = holderName;
         this.basePrice = basePrice;
-    }
-
-    public Tickets()
-    {
-        this.eventName = "";
-        this.holderName = "";
-        this.basePrice = 0;
     }
 
     public String getEventName() {
@@ -30,16 +22,15 @@ public class Tickets {
     public double getBasePrice() {
         return basePrice;
     }
-     public double calculatePrice(){
+
+    public double calculatePrice() {
         return basePrice;
-     }
+    }
 
     @Override
     public String toString() {
-        return "Tickets{" +
-                "eventName='" + eventName + '\'' +
-                ", holderName='" + holderName + '\'' +
-                ", basePrice=" + basePrice +
-                '}';
+        return "Ticket{eventName='" + eventName +
+                "', holderName='" + holderName +
+                "', basePrice=" + basePrice + "}";
     }
 }
